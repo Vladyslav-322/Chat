@@ -1,0 +1,1 @@
+alert('WELCOME to mu chat');
