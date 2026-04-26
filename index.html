@@ -6,18 +6,20 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>ROBOCHAT</h1>
+    
     <main>
         <h1 class="header">Robochat</h1>
         <ul id="messages">
         <li>Test Message</li>
         <li>Hello! Test message 2</li>
         </ul>
+        <ul id="messages"></ul>
         <form id="form">
         <input type="text" id="input" placeholder="Enter message...">
         <input type="submit" class="submit" value="Send">
         </form>
     </main>
 </body>
+<script src="https://cdn.socket.io/4.5.3/socket.io.min.js"></script>
 <script src="script.js"></script>
 </html>
